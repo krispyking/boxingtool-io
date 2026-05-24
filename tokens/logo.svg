@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 48" fill="none">
+  <!-- Icon -->
+  <rect x="2" y="8" width="32" height="32" rx="8" fill="#00D9FF"/>
+  <path d="M10 16h6v16h-6z" fill="#1A3A52"/>
+  <path d="M22 16h6v16h-6z" fill="#1A3A52"/>
+  <path d="M16 22h6v4h-6z" fill="#1A3A52"/>
+  <!-- Wordmark -->
+  <text x="42" y="32" font-family="Inter, sans-serif" font-weight="700" font-size="22" fill="#E8ECF0">Boxing</text>
+  <text x="112" y="32" font-family="Inter, sans-serif" font-weight="700" font-size="22" fill="#00D9FF">TOOL</text>
+</svg>

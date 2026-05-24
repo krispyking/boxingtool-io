@@ -1,0 +1,116 @@
+/* BoxingTOOL.io — Ring Precision Design Tokens */
+/* Generated 2026-05-24 */
+
+:root {
+  /* ─── Brand Colors ─── */
+  --bt-navy:          #1A3A52;
+  --bt-navy-light:    #234B6A;
+  --bt-navy-dark:     #0F2636;
+  --bt-steel:         #3D4A54;
+  --bt-steel-light:   #566573;
+  --bt-steel-dark:    #2A343C;
+  --bt-cyan:          #00D9FF;
+  --bt-cyan-light:    #33E1FF;
+  --bt-cyan-dark:     #00ADCC;
+  --bt-copper:        #B87333;
+  --bt-copper-light:  #D4944F;
+  --bt-copper-dark:   #8F5A28;
+
+  /* ─── Semantic Colors ─── */
+  --bt-bg-primary:    #FFFFFF;
+  --bt-bg-secondary:  #F4F6F8;
+  --bt-bg-tertiary:   #E8ECF0;
+  --bt-text-primary:  #1A3A52;
+  --bt-text-secondary:#5A6B78;
+  --bt-text-muted:    #8A97A3;
+  --bt-border:        #D1D9E0;
+  --bt-border-light:  #E8ECF0;
+
+  /* ─── Feedback Colors ─── */
+  --bt-success:       #2ECC71;
+  --bt-warning:       #F39C12;
+  --bt-danger:        #E74C3C;
+  --bt-info:          #00D9FF;
+
+  /* ─── Typography ─── */
+  --bt-font-display:  'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --bt-font-body:     'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --bt-font-mono:     'IBM Plex Mono', 'SF Mono', Consolas, monospace;
+
+  /* ─── Type Scale (1.250 — Major Third) ─── */
+  --bt-text-xs:       0.64rem;   /* 10.24px */
+  --bt-text-sm:       0.8rem;    /* 12.8px  */
+  --bt-text-base:     1rem;      /* 16px    */
+  --bt-text-md:       1.25rem;   /* 20px    */
+  --bt-text-lg:       1.563rem;  /* 25px    */
+  --bt-text-xl:       1.953rem;  /* 31.25px */
+  --bt-text-2xl:      2.441rem;  /* 39px    */
+  --bt-text-3xl:      3.052rem;  /* 48.8px  */
+
+  /* ─── Font Weights ─── */
+  --bt-weight-regular:  400;
+  --bt-weight-medium:   500;
+  --bt-weight-semibold: 600;
+  --bt-weight-bold:     700;
+
+  /* ─── Spacing (4px base) ─── */
+  --bt-space-1:  0.25rem;  /* 4px  */
+  --bt-space-2:  0.5rem;   /* 8px  */
+  --bt-space-3:  0.75rem;  /* 12px */
+  --bt-space-4:  1rem;     /* 16px */
+  --bt-space-5:  1.25rem;  /* 20px */
+  --bt-space-6:  1.5rem;   /* 24px */
+  --bt-space-8:  2rem;     /* 32px */
+  --bt-space-10: 2.5rem;   /* 40px */
+  --bt-space-12: 3rem;     /* 48px */
+  --bt-space-16: 4rem;     /* 64px */
+  --bt-space-20: 5rem;     /* 80px */
+  --bt-space-24: 6rem;     /* 96px */
+
+  /* ─── Border Radius ─── */
+  --bt-radius-sm:  4px;
+  --bt-radius-md:  8px;
+  --bt-radius-lg:  12px;
+  --bt-radius-xl:  16px;
+  --bt-radius-full: 9999px;
+
+  /* ─── Shadows ─── */
+  --bt-shadow-sm:  0 1px 2px rgba(26, 58, 82, 0.06);
+  --bt-shadow-md:  0 4px 12px rgba(26, 58, 82, 0.08);
+  --bt-shadow-lg:  0 8px 24px rgba(26, 58, 82, 0.12);
+  --bt-shadow-xl:  0 16px 48px rgba(26, 58, 82, 0.16);
+
+  /* ─── Breakpoints (reference only — use in media queries) ─── */
+  /* --bt-bp-mobile:  375px  */
+  /* --bt-bp-tablet:  768px  */
+  /* --bt-bp-desktop: 1024px */
+  /* --bt-bp-wide:    1440px */
+
+  /* ─── Transitions ─── */
+  --bt-transition-fast:   150ms ease;
+  --bt-transition-normal: 250ms ease;
+  --bt-transition-slow:   400ms ease;
+
+  /* ─── Z-Index Scale ─── */
+  --bt-z-dropdown: 100;
+  --bt-z-sticky:   200;
+  --bt-z-overlay:  300;
+  --bt-z-modal:    400;
+  --bt-z-toast:    500;
+}
+
+/* ─── Dark Mode ─── */
+[data-theme="dark"] {
+  --bt-bg-primary:    #0D1B26;
+  --bt-bg-secondary:  #142433;
+  --bt-bg-tertiary:   #1A3040;
+  --bt-text-primary:  #E8ECF0;
+  --bt-text-secondary:#A0B0BE;
+  --bt-text-muted:    #6A7A88;
+  --bt-border:        #2A3A48;
+  --bt-border-light:  #1F2F3D;
+  --bt-shadow-sm:     0 1px 2px rgba(0, 0, 0, 0.2);
+  --bt-shadow-md:     0 4px 12px rgba(0, 0, 0, 0.3);
+  --bt-shadow-lg:     0 8px 24px rgba(0, 0, 0, 0.4);
+  --bt-shadow-xl:     0 16px 48px rgba(0, 0, 0, 0.5);
+}
